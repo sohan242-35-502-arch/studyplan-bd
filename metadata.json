@@ -1,0 +1,6 @@
+{
+  "name": "StudyPlan BD",
+  "description": "Mobile-friendly study task prioritizer for university students in Dhaka with browser storage and Bangla top-task summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
